@@ -16,13 +16,13 @@ class Booking {
         switch (passengerType) {
 
             case "ADULT":
-                return passengerCount * BASE_FARE;
+                return passengerCount;
 
             case "CHILD":
-                return passengerCount * BASE_FARE / 2;
+                return passengerCount;
 
             case "SENIOR":
-                return passengerCount * BASE_FARE;
+                return passengerCount;
 
             default:
                 return 0;
