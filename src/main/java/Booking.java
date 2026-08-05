@@ -1,7 +1,5 @@
 class Booking {
 
-    private static final int BASE_FARE = 5000;
-
     private String passengerType;
     private int passengerCount;
 
